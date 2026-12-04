@@ -10,6 +10,9 @@ const PORT = process.env.PORT || 5000;
 
 app.use(cors());
 app.use(express.json());
+app.get('/', (req, res) => {
+  res.send('Scribbiles Backend is Running Successfully!');
+});
 
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/scribbiles';
 
